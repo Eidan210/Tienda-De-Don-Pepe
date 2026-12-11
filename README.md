@@ -1,11 +1,32 @@
-# Tienda de Don Pepe — control de inventario en PSeInt
+<div align="center">
+
+<a href="https://eidan210.github.io/portafolio-junior/">
+  <img src="docs/assets/banner.svg" alt="Tienda de Don Pepe" width="100%"/>
+</a>
+
+<br/>
+
+![PSeInt](https://img.shields.io/badge/PSeInt-pseudocódigo-1565C0?style=for-the-badge)
+![Lógica](https://img.shields.io/badge/lógica-Repetir_·_Según_·_Si-1565C0?style=for-the-badge)
+![Autores](https://img.shields.io/badge/autores-2-1565C0?style=for-the-badge)
+
+**Control de inventario de una tienda de barrio en PSeInt.**<br/>
+Stock, entradas, salidas y una alerta cuando queda poco.
+
+[El problema](#el-problema) ·
+[Tecnologías](#tecnologías) ·
+[Funciones clave](#funciones-clave) ·
+[Evidencias](#evidencias) ·
+[Instalación y uso](#instalación-y-uso) ·
+[Aprendizajes](#aprendizajes)
+
+</div>
+
+---
+
+## Sobre el proyecto
 
 Algoritmo en **PSeInt** que controla el inventario de agua de una tienda de barrio. Desde un menú se consulta el stock, se registran entradas (abastecimiento) y salidas (ventas), con una **alerta de stock crítico** cuando quedan 5 unidades o menos. Fue uno de mis primeros ejercicios de lógica de programación, hecho en pareja.
-
-![PSeInt](https://img.shields.io/badge/PSeInt-pseudocódigo-1E88E5?style=flat-square)
-![Lógica](https://img.shields.io/badge/lógica-Repetir_·_Según_·_Si-6A1B9A?style=flat-square)
-![Autores](https://img.shields.io/badge/autores-2-2E7D32?style=flat-square)
-![Último commit](https://img.shields.io/github/last-commit/Eidan210/Tienda-De-Don-Pepe?style=flat-square&label=último%20commit)
 
 ![Diagrama de flujo del algoritmo generado por PSeInt](docs/diagrama-flujo.webp)
 
@@ -76,6 +97,7 @@ pseint tienda_de_don_pepe.psc
 - **Leer un algoritmo como diagrama de flujo** y comprobarlo con una prueba de escritorio.
 - **Trabajar en pareja** sobre un mismo algoritmo.
 
----
-
-Desarrollado por **Eidan Alexander Carreño Cuadros** ([@Eidan210](https://github.com/Eidan210)) y **Maria Jose Castro Sanjuan**.
+<div align="center">
+<br/>
+<sub>Desarrollado por <b>Eidan Alexander Carreño Cuadros</b> (<a href="https://github.com/Eidan210">@Eidan210</a>) y <b>Maria Jose Castro Sanjuan</b> · <a href="https://eidan210.github.io/portafolio-junior/">Ver mi portafolio</a></sub>
+</div>

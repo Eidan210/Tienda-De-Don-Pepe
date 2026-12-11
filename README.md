@@ -43,10 +43,17 @@ Don Pepe lleva el inventario de agua de su tienda de memoria y no sabe cuándo d
 
 ## Funciones clave
 
+<img src="docs/assets/features.svg" alt="Menú, stock, entradas, salidas y alerta de stock crítico" width="100%"/>
+
+<details>
+<summary><b>Ver todas las funciones</b></summary>
+
 - **Menú repetitivo** que se muestra hasta elegir `0. salir`.
 - **Consultar stock** (empieza en 50 unidades) con alerta si quedan 5 o menos.
 - **Registrar entrada:** suma al inventario solo cantidades mayores que 0; si no, avisa *numero invalido*.
 - **Registrar salida:** descuenta la venta solo si el stock sigue siendo positivo, y lanza la alerta de stock crítico tras cada venta cuando corresponde.
+
+</details>
 
 ## Evidencias
 
